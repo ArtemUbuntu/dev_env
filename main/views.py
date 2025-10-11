@@ -3,15 +3,17 @@ from django.shortcuts import render
 
 def index(request):
     context = {
-        'title':'Home',
-        'content':'Главная страница - HOME',
-        'list':['first', 'second'],
-        'dict':{'first':1},
-        'is_authenticated': False
+        'title':'Home - Главная',
+        'content': 'Магазин мебели HOME'
     }
     return render(request, 'main/index.html', context)
 
 
 def about(request):
-    return HttpResponse('About page')
+    context = {
+        'title':'Home - О нас',
+        'content': 'О нас',
+        'text_on_page': 'Текст о том , какой классный и неповторимый наш магазин, причины , по которым стоит выбрать нас'
+    }
+    return render(request, 'main/about.html', context)
 
