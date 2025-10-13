@@ -1,19 +1,16 @@
 from django.http import HttpResponse
 from django.shortcuts import render
 
+
 def index(request):
-    context = {
-        'title':'Home - Главная',
-        'content': 'Магазин мебели HOME'
-    }
-    return render(request, 'main/index.html', context)
+    context = {"title": "Home - Главная", "content": "Магазин мебели HOME"}
+    return render(request, "main/index.html", context)
 
 
 def about(request):
     context = {
-        'title':'Home - О нас',
-        'content': 'О нас',
-        'text_on_page': 'Текст о том , какой классный и неповторимый наш магазин, причины , по которым стоит выбрать нас'
+        "title": "Home - О нас",
+        "content": "О нас",
+        "text_on_page": "Текст о том , какой классный и неповторимый наш магазин, причины , по которым стоит выбрать нас",
     }
-    return render(request, 'main/about.html', context)
-
+    return render(request, "main/about.html", context)
